@@ -1,0 +1,5 @@
+app_name = "posnext_plus_fiscal"
+app_title = "Posnext Plus Fiscal"
+app_publisher = "You"
+app_description = "Auto-generated module"
+app_license = "MIT"

@@ -1,0 +1,5 @@
+app_name = "posnext_plus_devices"
+app_title = "Posnext Plus Devices"
+app_publisher = "You"
+app_description = "Auto-generated module"
+app_license = "MIT"

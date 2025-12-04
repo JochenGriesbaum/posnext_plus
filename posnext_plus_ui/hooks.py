@@ -1,0 +1,5 @@
+app_name = "posnext_plus_ui"
+app_title = "Posnext Plus Ui"
+app_publisher = "You"
+app_description = "Auto-generated module"
+app_license = "MIT"
